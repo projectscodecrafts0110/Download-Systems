@@ -882,9 +882,30 @@ p {
 }
 
 .personal-project-card a {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  margin: 4px 8px 0 0;
+  padding: 0 10px;
+  border: 1px solid #efdfd2;
+  border-radius: 5px;
+  background: #fffaf6;
   color: #b64d0d;
   font-size: 10px;
   font-weight: 700;
+  line-height: 1.3;
+  transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.personal-project-card a:hover {
+  border-color: #e7c2a8;
+  background: #fff1e6;
+  color: #873e10;
+}
+
+.personal-project-card a:focus-visible {
+  outline: 2px solid #ed8a4d;
+  outline-offset: 2px;
 }
 
 .personal-empty {
