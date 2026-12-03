@@ -16,11 +16,12 @@ window.PERSONAL_PROJECTS = [
     technologies: ["HTML", "JavaScript"],
     url: "https://example.com/",
     downloadUrl: "https://github.com/OWNER/REPOSITORY/releases/download/v1.0.0/Example-Setup.exe",
+    manualUrl: "./manuals/Example-User-Manual.pdf",
   },
 ];
 ```
 
-`url` is an optional project or website link. `downloadUrl` is an optional installer link; it routes through the download reminder and download-password prompt.
+`url` is an optional project or website link. `downloadUrl` is an optional installer link; it routes through the download reminder and download-password prompt. `manualUrl` is an optional PDF link; for a manual stored in this repository, put it under `manuals/` and use a path such as `./manuals/Example-User-Manual.pdf`. HTTPS links to PDF files are also supported.
 
 The personal-projects page uses its own password, separate from the download password. Generate a SHA-256 hash using the steps in the download-password section below, then replace `REPLACE_WITH_A_DIFFERENT_SHA256_HASH` with that hash in `access-config.js`. Do not reuse the download password.
 

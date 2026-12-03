@@ -5,6 +5,7 @@ window.PERSONAL_PROJECTS = [
     description: "For SDO Candon City",
     technologies: ["C#", "WPF", ".NET10", "SQLite"],
     downloadUrl: "https://github.com/projectscodecrafts0110/Download-Systems/releases/download/v1-Health/DepEd-SDO-Health-Setup-1.0.0-win-x64.exe",
+    manualUrl: "./manuals/SDO-Candon-Health.pdf",
   },
 ];
 
@@ -85,6 +86,34 @@ window.PERSONAL_PROJECTS = [
         downloadLink.href = `./download.html?${downloadQuery.toString()}`;
         downloadLink.textContent = "Download installer ↓";
         card.append(downloadLink);
+      }
+
+      if (project.manualUrl) {
+        try {
+          const manualUrl = new URL(project.manualUrl, window.location.href);
+          const isLocalManual =
+            project.manualUrl.startsWith("./manuals/") &&
+            !project.manualUrl.split("/").includes("..") &&
+            manualUrl.origin === window.location.origin;
+          const isPdf = manualUrl.pathname.toLowerCase().endsWith(".pdf");
+
+          if (isPdf && (isLocalManual || manualUrl.protocol === "https:")) {
+            const manualLink = document.createElement("a");
+            manualLink.href = manualUrl.href;
+            manualLink.textContent = "Download user manual ↓";
+            if (isLocalManual) {
+              manualLink.download = manualUrl.pathname.split("/").pop();
+            } else {
+              manualLink.target = "_blank";
+              manualLink.rel = "noopener noreferrer";
+            }
+            card.append(manualLink);
+          } else {
+            console.error("Skipped an unsupported user manual URL.", project.manualUrl);
+          }
+        } catch (error) {
+          console.error("Skipped an invalid user manual URL.", error);
+        }
       }
 
       return card;
