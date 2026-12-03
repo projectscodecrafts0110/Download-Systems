@@ -15,9 +15,12 @@ window.PERSONAL_PROJECTS = [
     description: "A short summary of the project.",
     technologies: ["HTML", "JavaScript"],
     url: "https://example.com/",
+    downloadUrl: "https://github.com/OWNER/REPOSITORY/releases/download/v1.0.0/Example-Setup.exe",
   },
 ];
 ```
+
+`url` is an optional project or website link. `downloadUrl` is an optional installer link; it routes through the download reminder and download-password prompt.
 
 The personal-projects page uses its own password, separate from the download password. Generate a SHA-256 hash using the steps in the download-password section below, then replace `REPLACE_WITH_A_DIFFERENT_SHA256_HASH` with that hash in `access-config.js`. Do not reuse the download password.
 

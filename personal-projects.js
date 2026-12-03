@@ -1,8 +1,11 @@
 // Add project objects here. This source file is public on GitHub Pages.
 window.PERSONAL_PROJECTS = [
   {
-    
-  }
+    name: "Health Record Management System",
+    description: "For SDO Candon City",
+    technologies: ["C#", "WPF", ".NET10", "SQLite"],
+    downloadUrl: "https://github.com/projectscodecrafts0110/Download-Systems/releases/download/v1-Health/DepEd-SDO-Health-Setup-1.0.0-win-x64.exe",
+  },
 ];
 
 (() => {
@@ -71,6 +74,17 @@ window.PERSONAL_PROJECTS = [
         } catch (error) {
           console.error("Skipped a personal project with an invalid URL.", error);
         }
+      }
+
+      if (project.downloadUrl) {
+        const downloadLink = document.createElement("a");
+        const downloadQuery = new URLSearchParams({
+          app: project.name || "Personal project",
+          file: project.downloadUrl,
+        });
+        downloadLink.href = `./download.html?${downloadQuery.toString()}`;
+        downloadLink.textContent = "Download installer ↓";
+        card.append(downloadLink);
       }
 
       return card;
