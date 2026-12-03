@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f8f6">
+    <meta name="robots" content="noindex">
+    <title>Personal Projects — BHS Software Repository</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="access-config.js" defer></script>
+    <script src="personal-projects.js" defer></script>
+  </head>
+  <body id="top" class="personal-page">
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Baguio Holiday Supermart Software Repository home">
+          <img class="brand-logo" src="./assets/bhs-logo.png" alt="Baguio Holiday Supermart">
+          <span class="brand-copy">
+            <strong>BHS</strong>
+            <span>SOFTWARE REPOSITORY</span>
+          </span>
+        </a>
+        <a class="topbar-link" href="./">Back to repository <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main class="personal-main">
+        <section class="personal-panel" aria-labelledby="personal-title">
+          <div class="eyebrow section-eyebrow">PERSONAL WORKSPACE</div>
+          <h1 id="personal-title">Personal projects<span>.</span></h1>
+          <p class="personal-intro">A separate page for my personal projects and experiments.</p>
+
+          <form class="access-form" id="personal-access-form">
+            <label for="personal-password">Enter the page password</label>
+            <div class="access-input-row">
+              <input
+                id="personal-password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                required
+              >
+              <button class="hero-cta access-submit" type="submit">Continue</button>
+            </div>
+            <p class="access-feedback" id="personal-access-feedback" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="personal-content" id="personal-content" hidden>
+            <div class="personal-content-heading">
+              <h2>Project shelf</h2>
+              <span id="personal-project-count"></span>
+            </div>
+            <div class="personal-project-grid" id="personal-project-grid"></div>
+          </div>
+          <p class="personal-privacy-note">
+            This password prompt is only a casual deterrent. GitHub Pages is public, so it does not make this page or its source files private.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="brand footer-brand" href="./" aria-label="Baguio Holiday Supermart Software Repository home">
+          <img class="brand-logo" src="./assets/bhs-logo.png" alt="Baguio Holiday Supermart">
+          <span class="brand-copy">
+            <strong>BHS</strong>
+            <span>SOFTWARE REPOSITORY</span>
+          </span>
+        </a>
+        <p><strong>Harvy Raphael P. Virocel</strong> <span aria-hidden="true">·</span> Programmer · Baguio Holiday Supermart</p>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </footer>
+    </div>
+  </body>
+</html>

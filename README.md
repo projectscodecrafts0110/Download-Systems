@@ -4,6 +4,25 @@ A responsive, web-based software repository for Baguio Holiday Supermart. Browse
 
 The Baguio Holiday Supermart logo is stored at `assets/bhs-logo.png`.
 
+## Personal projects page
+
+The **Personal projects** link opens `personal.html`, which uses the existing password prompt before displaying entries from `window.PERSONAL_PROJECTS` in `personal-projects.js`:
+
+```js
+window.PERSONAL_PROJECTS = [
+  {
+    name: "Example project",
+    description: "A short summary of the project.",
+    technologies: ["HTML", "JavaScript"],
+    url: "https://example.com/",
+  },
+];
+```
+
+The personal-projects page uses its own password, separate from the download password. Generate a SHA-256 hash using the steps in the download-password section below, then replace `REPLACE_WITH_A_DIFFERENT_SHA256_HASH` with that hash in `access-config.js`. Do not reuse the download password.
+
+This is only a convenience prompt: all files and project data pushed to a public GitHub Pages repository remain publicly accessible in its source, including the password hashes. Do not put private information or confidential projects in this repository.
+
 ## Add software or a website
 
 Edit `apps.js` and add an object to `window.APP_LIST`:
