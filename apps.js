@@ -1,6 +1,21 @@
 // Add company software and websites here. See README.md for entry formats.
 window.APP_LIST = [
   {
+    name: "Commonroom Pilot",
+    description: "A mobile pilot for company work conversations and workspace access. Sign in with your existing company account.",
+    platforms: ["Android"],
+    releases: [
+      {
+        version: "0.1.0-debug",
+        downloadUrl: "./downloads/APK/Commonroom-Pilot-0.1.0-debug.apk",
+      },
+    ],
+    category: "Team Communication",
+    status: "Mobile Pilot",
+    icon: "◈",
+    iconBackground: "#e7f0ec",
+  },
+  {
     name: "Front Desk System",
     description: "An offline hotel front-office app for managing rooms, guests, reservations, check-ins, and folios.",
     platforms: ["FO"],

@@ -59,13 +59,13 @@ window.APP_LIST = [
 ];
 ```
 
-- Put releases in newest-first order. The first release is treated as the latest; the app card shows its version and download button. Visitors can expand **Release history** to read notes or download an older version.
+- Put releases in newest-first order. The first release is treated as the latest; the app card shows its version and download button. Visitors can expand **Release history** to read notes or download an older version. Local `.exe` and `.apk` files are supported through the download reminder.
 - Each release needs a `version` and can include a `date` (`YYYY-MM-DD`), a `notes` array, and a `downloadUrl`.
 - For installers stored in this repository, use their path relative to the site, such as `./downloads/Tiny-Notes/1.2.0/Setup.exe`. You can also use a GitHub Releases URL such as `https://github.com/OWNER/REPOSITORY/releases/tag/v1.2.0`.
 - `platforms` is an array, for example `["Windows"]` or `["Windows", "macOS"]`. Its values become the platform filters.
 - `category`, `status`, `icon`, and `iconBackground` are optional.
 - Keep each version's installer at a distinct path so adding a newer release does not replace older downloads. GitHub limits individual repository files to 100 MB; use GitHub Releases for larger installers.
-- Download buttons for local `.exe` files open a testing reminder first, then start the download after eight seconds. Visitors can download immediately or cancel the automatic download. Keep the reminder accurate for the app's current testing status.
+- Download buttons for local `.exe` and `.apk` files open a testing reminder first, then start the download after eight seconds. Visitors can download immediately or cancel the automatic download. Keep the reminder accurate for the app's current testing status.
 - Older app entries using top-level `version` and `downloadUrl` are still supported; add a `releases` array when you want to track release history.
 - To list a company website, use `type: "website"`, `platforms: ["Website"]`, and an HTTPS `websiteUrl`. The catalog shows **Visit website** and opens the external site in a new tab, without routing it through the installer reminder.
 

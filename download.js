@@ -34,7 +34,7 @@
   const file = params.get("file");
 
   const localInstallerPattern =
-    /^\.\/downloads\/(?:[A-Za-z0-9_-][A-Za-z0-9._-]*\/)*[A-Za-z0-9][A-Za-z0-9._-]*\.exe$/i;
+    /^\.\/downloads\/(?:[A-Za-z0-9_-][A-Za-z0-9._-]*\/)*[A-Za-z0-9][A-Za-z0-9._-]*\.(?:exe|apk)$/i;
   const githubReleaseAssetPattern =
     /^https:\/\/github\.com\/[A-Za-z0-9-]+\/[A-Za-z0-9._-]+\/releases\/download\/[^/?#]+\/[^/?#]+(?:\?[^#]*)?$/i;
   const githubReleasePagePattern =
