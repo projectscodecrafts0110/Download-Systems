@@ -14,8 +14,8 @@ window.APP_LIST = [
         downloadUrl: "./downloads/APK/Commonroom-Pilot-0.2.0-debug.apk",
       },
       {
-        version: "0.5.3-debug",
-        downloadUrl: "./downloads/APK/Commonroom-Pilot-0.5.3-debug.apk",
+        version: "0.6.2-debug",
+        downloadUrl: "./downloads/APK/Commonroom-Pilot-0.6.2-debug.apk",
       },
     ],
     category: "Team Communication",
