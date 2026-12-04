@@ -9,6 +9,10 @@ window.APP_LIST = [
         version: "0.1.0-debug",
         downloadUrl: "./downloads/APK/Commonroom-Pilot-0.1.0-debug.apk",
       },
+      {
+        version: "0.2.0-debug",
+        downloadUrl: "./downloads/APK/Commonroom-Pilot-0.2.0-debug.apk",
+      },
     ],
     category: "Team Communication",
     status: "Mobile Pilot",
